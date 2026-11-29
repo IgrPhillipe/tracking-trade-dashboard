@@ -21,8 +21,8 @@ Control panel dashboard for field inspections and action plans. It reads mock da
 
 ### Installation
 ```bash
-git clone git@github.com:IgrPhillipe/tt-dashboard.git
-cd tt-dashboard
+git clone git@github.com:IgrPhillipe/tracking-trade-dashboard.git
+cd tracking-trade-dashboard
 yarn install
 ```
 
