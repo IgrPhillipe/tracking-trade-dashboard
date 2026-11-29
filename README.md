@@ -30,6 +30,8 @@ yarn install
 ```bash
 yarn start
 ```
+
+Other scripts:
 - `yarn build`: production build in `build/`
 
 ## Project Structure
